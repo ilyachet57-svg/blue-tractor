@@ -3,6 +3,11 @@
 
 Оригинальные модели трактора «Вектор 145», прицепа, водителя, построек, растительности и других объектов строятся кодом игры. Двигатель, звуковые эффекты и сигналы синтезируются через Web Audio. Название модели и локация вымышлены.
 
+Плюх, Пончик и Ириска — оригинальные персонажи игры. Инструментальная композиция «По просёлку» написана для игры и синтезируется в браузере.
+Песни группы «Синий Трактор» доступны через официальный плеер Apple Music при выборе в музыкальном меню. Записи в сборку не входят.
+https://music.apple.com/ru/song/1790345358
+https://music.apple.com/ru/playlist/the-blue-tractor-essentials/pl.f0fb50c3c42a44e2973e86e8ff516107
+
 Текстуры и панорама неба предоставлены Poly Haven по CC0 1.0.
 https://polyhaven.com/license
 https://creativecommons.org/publicdomain/zero/1.0/
@@ -10,6 +15,12 @@ https://creativecommons.org/publicdomain/zero/1.0/
 
 Kloofendal 48d Partly Cloudy (Pure Sky) — Greg Zaal, обработка неба Jarod Guest
 https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky
+
+Muddy Tracks — Amal Kumar
+https://polyhaven.com/a/muddy_tracks
+
+Red Dirt Mud 01 — Rob Tuytel
+https://polyhaven.com/a/red_dirt_mud_01
 
 Brown Mud Dry — Rob Tuytel
 https://polyhaven.com/a/brown_mud_dry

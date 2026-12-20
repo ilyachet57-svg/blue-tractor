@@ -3,7 +3,7 @@
    on each new visit so a new release takes effect without clearing data. */
 const ROOT=self.registration.scope
 const PREFIX='blue-tractor:'+new URL(ROOT).pathname+':'
-const CACHE=PREFIX+'191dfe149b1836ae'
+const CACHE=PREFIX+'16b087988ef97b1b'
 const main=new URL('index.html',ROOT).href
 const assets=['index.html','manifest.webmanifest','icon-192.png','icon-512.png'].map(file=>new URL(file,ROOT).href)
 self.addEventListener('install',event=>{
