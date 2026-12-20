@@ -3,7 +3,7 @@
    on each new visit so a new release takes effect without clearing data. */
 const ROOT=self.registration.scope
 const PREFIX='blue-tractor:'+new URL(ROOT).pathname+':'
-const CACHE=PREFIX+'4c0537ecdef7b31b'
+const CACHE=PREFIX+'8b78ac3387b90d4d'
 const main=new URL('index.html',ROOT).href
 const song=new URL('evening.mp3',ROOT).href
 // iOS asks for two bytes first, then requests playback and seek ranges.
@@ -19,7 +19,7 @@ async function audioRange(saved,range){
     'Content-Type':'audio/mpeg','Accept-Ranges':'bytes','Content-Length':String(end-start+1),
     'Content-Range':'bytes '+start+'-'+end+'/'+n}})
 }
-const assets=['evening.mp3','index.html','manifest.webmanifest','icon-192.png','icon-512.png'].map(file=>new URL(file,ROOT).href)
+const assets=['summer.html','evening.mp3','index.html','manifest.webmanifest','icon-192.png','icon-512.png'].map(file=>new URL(file,ROOT).href)
 self.addEventListener('install',event=>{
   event.waitUntil((async()=>{
     const store=await caches.open(CACHE)

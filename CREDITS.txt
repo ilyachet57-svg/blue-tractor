@@ -24,6 +24,69 @@ https://polyhaven.com/a/bark_brown_01
 
 Сглаживание FXAA использует шейдер из Three.js на основе алгоритма NVIDIA, C# реализации Jasper Flick и GLSL-порта Dave Hoskins.
 
+ЛЕТНЯЯ ФЕРМА
+
+Синий трактор · Заречье
+Компоненты и материалы
+
+Оригинальные модели трактора «Вектор 145», прицепа, водителя, построек, растительности и других объектов строятся кодом игры. Двигатель, звуковые эффекты и сигналы синтезируются через Web Audio. Название модели и локация вымышлены.
+
+Плюх, Пончик и Ириска — оригинальные персонажи игры. Инструментальная композиция «По просёлку» написана для игры и синтезируется в браузере.
+Песни группы «Синий Трактор» доступны через официальный плеер Apple Music при выборе в музыкальном меню. Записи в сборку не входят.
+https://music.apple.com/ru/song/1790345358
+https://music.apple.com/ru/playlist/the-blue-tractor-essentials/pl.f0fb50c3c42a44e2973e86e8ff516107
+
+Текстуры и панорама неба предоставлены Poly Haven по CC0 1.0.
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+Панорама преобразована из HDR, карты местности сжаты в WebP. Материалы также использованы в процедурных текстурах сена и деревьев.
+
+Kloofendal 48d Partly Cloudy (Pure Sky) — Greg Zaal, обработка неба Jarod Guest
+https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky
+
+Muddy Tracks — Amal Kumar
+https://polyhaven.com/a/muddy_tracks
+
+Red Dirt Mud 01 — Rob Tuytel
+https://polyhaven.com/a/red_dirt_mud_01
+
+Brown Mud Dry — Rob Tuytel
+https://polyhaven.com/a/brown_mud_dry
+
+Gravel Road — Amal Kumar
+https://polyhaven.com/a/gravel_road
+
+Farm Furrows — Amal Kumar
+https://polyhaven.com/a/farm_furrows
+
+Leafy Grass — Charlotte Baglioni
+https://polyhaven.com/a/leafy_grass
+
+Withered Grass — Charlotte Baglioni
+https://polyhaven.com/a/withered_grass
+
+Wood Planks Grey — Rob Tuytel
+https://polyhaven.com/a/wood_planks_grey
+
+Bark Brown 01 — Rob Tuytel
+https://polyhaven.com/a/bark_brown_01
+
+Графический движок Three.js
+https://github.com/mrdoob/three.js
+
+Шрифты Manrope и Oswald, поставка Fontsource
+https://fontsource.org/fonts/manrope
+https://fontsource.org/fonts/oswald
+
+Формирование QR-кода для локальной сети
+https://github.com/soldair/node-qrcode
+https://github.com/tcort/dijkstrajs
+
+Материал по оптимизации WebGL, использованный при разработке
+https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-performance/SKILL.md
+
+Тексты лицензий библиотек и шрифтов добавляются в сборку из установленных пакетов.
+
 Three.js 0.187.0
 
 The MIT License
