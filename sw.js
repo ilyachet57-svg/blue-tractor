@@ -3,7 +3,7 @@
    on each new visit so a new release takes effect without clearing data. */
 const ROOT=self.registration.scope
 const PREFIX='blue-tractor:'+new URL(ROOT).pathname+':'
-const CACHE=PREFIX+'0b4561c5c72c1399'
+const CACHE=PREFIX+'831ddfc2fb8539bf'
 const main=new URL('index.html',ROOT).href
 const song=new URL('evening.mp3',ROOT).href
 // iOS asks for two bytes first, then requests playback and seek ranges.
