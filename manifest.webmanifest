@@ -1,13 +1,13 @@
 {
-  "name": "Синий трактор · Заречье",
+  "name": "Снежная смена · Синий трактор",
   "short_name": "Трактор",
   "lang": "ru",
   "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "theme_color": "#141d27",
-  "background_color": "#141d27",
+  "theme_color": "#101e31",
+  "background_color": "#101e31",
   "icons": [
     {
       "src": "./icon-192.png",
