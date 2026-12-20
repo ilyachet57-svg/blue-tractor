@@ -1,11 +1,25 @@
 /* The release script stamps a fresh version for every game build.
-   Cache only this game's entry point and icons. A connection is preferred
+   Cache only this game's entry point, soundtrack and icons. A connection is preferred
    on each new visit so a new release takes effect without clearing data. */
 const ROOT=self.registration.scope
 const PREFIX='blue-tractor:'+new URL(ROOT).pathname+':'
-const CACHE=PREFIX+'440367a00b6bfa29'
+const CACHE=PREFIX+'4c0537ecdef7b31b'
 const main=new URL('index.html',ROOT).href
-const assets=['index.html','manifest.webmanifest','icon-192.png','icon-512.png'].map(file=>new URL(file,ROOT).href)
+const song=new URL('evening.mp3',ROOT).href
+// iOS asks for two bytes first, then requests playback and seek ranges.
+// Cache the entire response once and synthesize the partial responses locally.
+async function audioRange(saved,range){
+  const match=/^bytes=(\d*)-(\d*)$/.exec(range)
+  if(!match||!match[1]&&!match[2])return saved
+  const data=await saved.arrayBuffer(),n=data.byteLength
+  const start=match[1]?Number(match[1]):Math.max(n-Number(match[2]),0)
+  const end=match[1]&&match[2]?Math.min(Number(match[2]),n-1):n-1
+  if(start>end||start>=n)return new Response(null,{status:416,headers:{'Content-Range':'bytes */'+n}})
+  return new Response(data.slice(start,end+1),{status:206,headers:{
+    'Content-Type':'audio/mpeg','Accept-Ranges':'bytes','Content-Length':String(end-start+1),
+    'Content-Range':'bytes '+start+'-'+end+'/'+n}})
+}
+const assets=['evening.mp3','index.html','manifest.webmanifest','icon-192.png','icon-512.png'].map(file=>new URL(file,ROOT).href)
 self.addEventListener('install',event=>{
   event.waitUntil((async()=>{
     const store=await caches.open(CACHE)
@@ -29,6 +43,8 @@ self.addEventListener('fetch',event=>{
   event.respondWith((async()=>{
     const store=await caches.open(CACHE)
     const saved=await store.match(key)
+    const range=event.request.headers.get('range')
+    if(key===song&&saved&&range)return audioRange(saved,range)
     if(saved&&key!==main)return saved
     try{
       const page=await fetch(event.request,{cache:'no-cache'})
